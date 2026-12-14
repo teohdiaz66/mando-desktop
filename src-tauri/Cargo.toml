@@ -1,6 +1,6 @@
 [package]
 name = "mando-desktop"
-version = "0.1.0"
+version = "0.1.1"
 description = "Mando — tu día, bajo tu mando (app de escritorio)"
 authors = ["Mando"]
 edition = "2021"
