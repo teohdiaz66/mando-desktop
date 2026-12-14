@@ -1,0 +1,19 @@
+[package]
+name = "mando-desktop"
+version = "0.1.0"
+description = "Mando — tu día, bajo tu mando (app de escritorio)"
+authors = ["Mando"]
+edition = "2021"
+
+[lib]
+name = "mando_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[profile.release]
+opt-level = 3
