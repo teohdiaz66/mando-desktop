@@ -1,5 +1,8 @@
 name: Build Mando Desktop
 
+permissions:
+  contents: write
+
 # Se dispara al crear un tag de versión, p. ej.: git tag v0.1.0 && git push --tags
 on:
   push:
