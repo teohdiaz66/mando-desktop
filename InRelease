@@ -1,0 +1,22 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Mando
+Label: Mando Desktop
+Suite: stable
+Codename: stable
+Date: Tue, 15 Dec 2026 18:51:01 UTC
+Architectures: amd64
+Components: main
+Description: Actualizaciones de Mando Desktop para Linux
+MD5Sum:
+ 8ca9228611c8546272d9b7baa1c51d07 585 Packages
+SHA256:
+ 79e99430ddd37db28191b87e8dfc215fe2fff31a86a7c0b5cb544ee9fcbe4388 585 Packages
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTriJlJHr70jsExQtKZ0IrSLJCEoAUCayGMFwAKCRCZ0IrSLJCE
+oLhqAQCHadT0wAZC3zKspZnfEIW6XzCyDibogCZpXUnTFmmIcQD/SOUEXQREfw7h
+rx7wWVqAZkZ71mi43nbHp2ezvR+/vAE=
+=3HT8
+-----END PGP SIGNATURE-----

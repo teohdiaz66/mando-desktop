@@ -1,0 +1,15 @@
+Package: mando
+Version: 0.1.4
+Architecture: amd64
+Installed-Size: 15345
+Maintainer: Mando
+Priority: optional
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Description: Mando — tareas, hábitos y estudio en una sola app.
+ App de escritorio de Mando. Carga la versión web oficial (usomando.vercel.app) en una ventana nativa, con su icono y sus instaladores para Windows y Linux.
+Filename: ./mando_0.1.4_amd64.deb
+Size: 4316548
+MD5sum: 6bedad53613f438260c0306d366865ed
+SHA1: 4d9e5ee3dea521dd31c44d36c2e52ea5b1f21b13
+SHA256: b766d85f4eab8bb4d539bb616b57def5658baa396a994b3d812927efc6a2481c
+
